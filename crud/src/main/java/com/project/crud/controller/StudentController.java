@@ -47,9 +47,4 @@ public class StudentController {
         studentsRepository.save(existingStudent);
         return ResponseEntity.ok().body(existingStudent);
     }
-
-    @DeleteMapping("/delete_student/{id}")
-    public void deleteStudent(@PathVariable Long id) {
-        studentsRepository.deleteById(id);
-    }
 }
